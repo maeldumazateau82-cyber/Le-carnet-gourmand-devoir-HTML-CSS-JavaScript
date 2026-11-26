@@ -1,0 +1,116 @@
+body {
+  max-width: 1050px;
+  margin: auto;
+  padding: 16px;
+  background-color: #f6f7fb;
+  font-size: 14px;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+  color: #111827;
+}
+
+small {
+  color: #6b7280;
+  opacity: 0.7;
+}
+footer {
+  text-align: center;
+}
+
+.recette {
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: #fafafa;
+}
+
+/* Formulaire */
+.form {
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+fieldset legend {
+  font-size: large;
+}
+.champs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+.champs textarea,
+.champs input {
+  border: none;
+  outline: none;
+}
+.colonnes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.droite {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: #fafafa;
+}
+
+/* avis clients */
+.btnpublier {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background-color: #2563eb;
+  width: 100%;
+  color: white;
+}
+#avisClients div {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 12px;
+}
+
+#avisClients div button {
+  padding: 6px 10px;
+  border-radius: 10px;
+  color: #dc2626;
+  border: none;
+  cursor: pointer;
+  font-weight: bolder;
+}
+
+#messageErreur {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border-radius: 1em;
+  background-color: #fee2e2;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+#messageErreur:empty {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .colonnes {
+    grid-template-columns: 1fr;
+  }
+  
+}

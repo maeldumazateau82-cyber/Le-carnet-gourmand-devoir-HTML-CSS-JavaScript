@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Le site pour trouver les meilleurs recettes gourmandes"
+    />
+    <link rel="stylesheet" href="./asset/css/style.css" />
+    <title>Le Carnet Gourmand</title>
+  </head>
+
+  <body>
+    <header>
+      <span>&#x1F958;</span> <strong>Le carnet des gourmands</strong>
+      <div><small>Avis des lecteurs</small></div>
+    </header>
+    <main>
+      <div class="titre">
+        <h1>Pâtes crémeuses au citron</h1>
+        <small
+          >Laissez votre avis sur cette recette grâce au formulaire
+          ci-contre.</small
+        >
+      </div>
+
+      <div class="colonnes">
+        <section class="recette">
+          <h2>Ingrédients</h2>
+          <ul>
+            <li>Pâtes</li>
+            <li>Crème</li>
+            <li>Citron</li>
+            <li>Parmesan</li>
+          </ul>
+          <h2>Préparations</h2>
+          <ol>
+            <li>Cuire les pâtes.</li>
+            <li>Mélanger la crème et le citron.</li>
+            <li>Ajouter le parmesan.</li>
+          </ol>
+        </section>
+
+        <div class="droite">
+          <div class="commentaires">
+            <form id="formAvis">
+              <fieldset>
+                <legend><strong>Laisser un commentaire</strong></legend>
+                <div class="champs">
+                  <label for="name">Votre nom</label>
+                  <input
+                    type="text"
+                    name="nom"
+                    id="name"
+                    placeholder="Ex : Léa"
+                    required
+                  />
+                  <small>Minimum 2 caractères</small>
+                </div>
+                <div class="champs">
+                  <label for="commentaire">Votre commentaire</label>
+                  <textarea
+                    name="commentaire"
+                    id="commentaire"
+                    placeholder="Votre avis sur la recette..."
+                    cols="2"
+                    rows="8"
+                    required
+                  ></textarea>
+                  <small>Minimum 10 caractères</small>
+                </div>
+                <button type="submit" id="publier" class="btnpublier">
+                  Publier
+                </button>
+                <p id="messageErreur"></p>
+              </fieldset>
+            </form>
+          </div>
+
+          <section id="avisClients">
+            <h2>Commentaires</h2>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer><small>Devoir JavaScript - FrontEnd</small></footer>
+    <script src="asset/js/JavaScript.js" defer></script>
+  </body>
+</html>
